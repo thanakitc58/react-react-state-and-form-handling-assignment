@@ -123,6 +123,13 @@ input::placeholder {
   margin-bottom: 10px;
 }
 
+.error-message {
+  color: red;
+  font-size: 20px;
+  margin-top: 5px;
+  margin-left: 20px;
+}
+
 label {
   display: flex;
   align-items: center;
